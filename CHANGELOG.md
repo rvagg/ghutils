@@ -1,3 +1,10 @@
+## [5.0.18](https://github.com/rvagg/ghutils/compare/v5.0.17...v5.0.18) (2026-12-01)
+
+### Trivial Changes
+
+* **deps-dev:** bump semantic-release from 25.0.9 to 26.0.1 ([#45](https://github.com/rvagg/ghutils/issues/45)) ([8aafa39](https://github.com/rvagg/ghutils/commit/8aafa3940256cc7048fe92f97cac0da3626157ff))
+* **deps:** bump the github-actions-minor-patch group with 2 updates ([#44](https://github.com/rvagg/ghutils/issues/44)) ([4c469f8](https://github.com/rvagg/ghutils/commit/4c469f89057653927cd2503bbb96617e76e2f794))
+
 ## [5.0.17](https://github.com/rvagg/ghutils/compare/v5.0.16...v5.0.17) (2026-11-03)
 
 ### Trivial Changes
