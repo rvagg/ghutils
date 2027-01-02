@@ -24,7 +24,7 @@
     "test": "npm run lint && npm run test:unit"
   },
   "devDependencies": {
-    "@semantic-release/changelog": "^7.0.0",
+    "@semantic-release/changelog": "^8.0.0",
     "@semantic-release/commit-analyzer": "^14.0.0",
     "@semantic-release/git": "^11.0.0",
     "@semantic-release/github": "^13.0.2",
